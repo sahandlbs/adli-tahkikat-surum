@@ -1,5 +1,5 @@
 # Adli Tahkikat Programı
 
-Güncel sürüm: **13.0**
+Güncel sürüm: **14.0**
 
 [APK indir](https://github.com/sahandlbs/adli-tahkikat-surum/raw/main/AdliTahkikat.apk)
